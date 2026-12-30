@@ -14,7 +14,7 @@ Thank you for helping. This project handles health data, so a few rules matter m
 
 ## Data
 
-- The source data is the Excel squad's **Clean Handoff Pack v2**. It is committed once, to `kaduna-amr-sql/seed/`, as the single agreed input, and is also available as a [release download](https://github.com/AMR-Playbook/.github/releases/tag/excel-handoff-v2). Don't commit copies of it, or any other data file, anywhere else.
+- The source data is the Excel squad's **Clean Handoff Pack v2**. It is committed once, to [`kaduna-amr-sql/seed/`](https://github.com/AMR-Playbook/kaduna-amr-sql/tree/main/seed), as the single agreed input, and is also available as a [release download](https://github.com/AMR-Playbook/.github/releases/tag/excel-handoff-v2). Don't commit copies of it, or any other data file, anywhere else.
 - Sheets `4_ISOLATES` and `5_AST_RESULTS` are read-only source. Load them, don't change them.
 - Never commit passwords, connection strings or `.env` files.
 

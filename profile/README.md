@@ -46,6 +46,22 @@ flowchart LR
 
 ---
 
+## Where we are
+
+This is a learning sprint at an early stage. All of its patient data is invented.
+
+| Part | State |
+|---|---|
+| Cleaned workbook | Done |
+| Database, loading, rejects, first-isolate rule, reporting views | Works. Rebuilds 23 of the 25 answer key numbers. The other two describe the raw file, which is not published. |
+| Python pipeline, intervals, trend tests, hospital comparison, risk model | Works, and agrees with the database |
+| [Web version of the dashboard pages](https://github.com/AMR-Playbook/kaduna-amr-powerbi/tree/main/web) | Works from a clone. Not published as a site. |
+| Power BI report | Not built. The model, measures and build guide are written but have not been opened in Power BI Desktop. |
+| Test with people who do not work in data | Not run |
+| Real hospital data | None |
+
+---
+
 ## Repositories
 
 | Repository | What lives there |
@@ -54,7 +70,7 @@ flowchart LR
 | [`kaduna-amr-python`](https://github.com/AMR-Playbook/kaduna-amr-python) | **Pipeline.** Reproducible analysis in Python: antibiogram rebuild, trend statistics with uncertainty, and the resistance risk model. |
 | [`kaduna-amr-powerbi`](https://github.com/AMR-Playbook/kaduna-amr-powerbi) | **Dashboards.** Power BI data model, measures, the clinical antibiogram screen and the management view. |
 
-Data cleaning is done in Excel and has no repository. The cleaned workbook is committed to `kaduna-amr-sql/seed/` as the single agreed input, and is also available as a [release download](https://github.com/AMR-Playbook/.github/releases/tag/excel-handoff-v2).
+Data cleaning is done in Excel and has no repository. The cleaned workbook is committed to [`kaduna-amr-sql/seed/`](https://github.com/AMR-Playbook/kaduna-amr-sql/tree/main/seed) as the single agreed input, and is also available as a [release download](https://github.com/AMR-Playbook/.github/releases/tag/excel-handoff-v2).
 
 ---
 
